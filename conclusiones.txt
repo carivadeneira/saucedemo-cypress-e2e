@@ -1,0 +1,8 @@
+Conclusiones y Hallazgos 
+
+- Se implementó un flujo E2E estable utilizando selectores data-test.
+- Se dejó la configuración nativa de Cypress (videos/screenshots) como evidencia suficiente.
+- La estructura es intencionalmente minimalista para fácil mantenimiento y rápida ejecución.
+- El proyecto puede ampliarse a Page Objects o integrar un reporter en el futuro si el cliente lo solicita.
+- Se aplicó Page Object Model para mantener bajo acoplamiento y alta mantenibilidad.
+- El spec orquesta el flujo; la lógica por página encapsula acciones y aserciones clave.
